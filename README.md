@@ -1,6 +1,4 @@
-# 👋 Hi there!
-newbie developer
+## 👋 Hi there!
 
-# 📫 Contact
-kimdu0204@gmail.com
+Email : kimdu0204@gmail.com
 
