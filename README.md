@@ -1,6 +1,6 @@
-##👋 Hi there!
+# 👋 Hi there!
 newbie developer
 
-##📫 Contact
+# 📫 Contact
 kimdu0204@gmail.com
 
